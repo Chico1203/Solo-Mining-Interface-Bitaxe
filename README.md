@@ -1,5 +1,7 @@
 # Solo-Mining-Interface-Bitaxe
 
+Langue : Français / English 
+
 <img width="3667" height="1592" alt="Capture d&#39;écran 2026-12-14 033641" src="https://github.com/user-attachments/assets/d45d7c18-1dac-4570-a949-1126ea36d3b2" />
 <img width="3277" height="1615" alt="Capture d&#39;écran 2026-12-14 033633" src="https://github.com/user-attachments/assets/7a643686-e6c2-4917-937c-d9d58f7dd081" />
 <img width="3785" height="1595" alt="Capture d&#39;écran 2026-12-14 033617" src="https://github.com/user-attachments/assets/d32ce9e4-0ce4-4428-b13d-527d44d41143" />
